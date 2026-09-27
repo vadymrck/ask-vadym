@@ -12,7 +12,7 @@ I built this project to showcase my QA engineering expertise in an interactive w
 
 | Layer | Technology |
 |-------|------------|
-| Frontend | Next.js 14, TypeScript, TailwindCSS |
+| Frontend | Next.js 16, TypeScript, Tailwind CSS 4 |
 | Backend | FastAPI, Python 3.11+, OpenAI SDK |
 | AI Model | gpt-4o-mini |
 | Hosting | Vercel (frontend), Railway (backend) |
@@ -22,7 +22,7 @@ I built this project to showcase my QA engineering expertise in an interactive w
 ### Prerequisites
 
 - Python 3.11+
-- Node.js 18+
+- Node.js 20.9+
 - OpenAI API key
 
 ### Backend
@@ -67,7 +67,7 @@ ask-vadym/
 ├── frontend/          # Next.js application
 │   ├── src/
 │   │   ├── app/       # Pages
-│   │   └── components/# UI components
+│   │   └── components/ # UI components
 │   └── package.json
 └── README.md
 ```
