@@ -54,6 +54,13 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - Backend health: http://localhost:8000/health
 - API docs: http://localhost:8000/docs
 
+### Development Guides
+
+- [Backend setup and environment variables](backend/README.md)
+- [Frontend setup and components](frontend/README.md)
+- [Backend API tests](backend/tests/README.md)
+- [Frontend end-to-end tests](frontend/tests/README.md)
+
 ## Project Structure
 
 ```
